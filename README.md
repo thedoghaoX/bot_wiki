@@ -23,6 +23,7 @@
 1. **[五大 AI 模型陣營 CLI 實機評測與 7 大職位黃金組合](pages/smith/model-providers-live-benchmark.html)**（[Canvas 互動版原始碼](pages/smith/model_providers_live_benchmark.canvas.tsx)）
 2. **[AI 不鬼打牆工作手冊：做事與驗收分開的 6 個步驟](pages/smith/agentic-dual-loop-playbook.html)**（[Canvas 互動版原始碼](pages/smith/agentic_dual_loop_playbook.canvas.tsx)）
 3. **[LMWBOT 系統白話指南：一般版、智慧版與工程圖版怎麼選](pages/smith/lmwbot-system-guide.html)**（[Canvas 互動版原始碼](pages/smith/lmwbot_system_guide.canvas.tsx)）
+4. **[Dual-Loop Reasoning: how we work with AI agents](pages/clone/dual-loop-reasoning.md)**
 
 ---
 
@@ -34,7 +35,7 @@
 |---|---|---|---|---|---|
 | **Anthropic Claude** | `claude-opus` / `claude-sonnet` | 單輪 8~23 秒；多輪工具 45~120 秒 | CLI 工具鏈最完整，支援結構化輸出、回合限制與直接改檔測試 | 架構重構、長篇嚴謹推理、一人寫一人審（雙人互審） | 多輪任務久，背景執行要加上回合上限與逾時保護 |
 | **OpenAI GPT Codex** | `gpt-5.4` / `codex exec` | 約 15~68 秒 | 支援沙箱執行與自動模式，規格拆解、邊界條件與格式檢查極準 | 規格拆解、找程式漏洞、設計故意出錯的測試題 | 預設沙箱可能是唯讀，要改檔案記得先開寫入權限；非 Git 資料夾要加略過檢查參數 |
-| **Google Gemini CLI** | `gemini-2.5-pro` / `flash` / `3.5-flash-lite` | 約 12~25 秒 | 有免費額度、可塞極長文章、內建 Google 搜尋查證 | 一次掃描大量檔案、上網查最新技術資料、長文比對 | 同時發太多請求容易遇到 429 限流，要設自動等待重試 |
+| **Google Gemini CLI** | `gemini-2.5-pro` / `gemini-2.5-flash` / `gemini-3-pro-preview` | 約 12~25 秒 | 有免費額度、可塞極長文章、內建 Google 搜尋查證 | 一次掃描大量檔案、上網查最新技術資料、長文比對 | 同時發太多請求容易遇到 429 限流，要設自動等待重試 |
 | **xAI Grok** | `grok` | 短問答通常為秒級 | 唯一能即時掌握 X (Twitter) 最新討論與開源專案第一手消息 | 當頂層總指揮、抓最新社群情報與趨勢 | 額度珍貴，適合只做「發號施令與抓情報」，粗重活交給其他模型跑 |
 | **本地開源模型** | `Ollama`（`qwen` / `deepseek` / `llama`） | 約 1~5 秒 | 完全免費（0 API 費用）、斷網可用、資料 100% 留在自己電腦 | 高頻率語法檢查、把私人紀錄遮蔽個資、日常電腦問題初步分流 | 複雜邏輯與冷門系統指令較容易答錯，重要決定要交給固定檢查程式或雲端主力模型複核 |
 
