@@ -78,3 +78,11 @@
 | **一般版（日常救機與工作助理）** | 用白話幫你檢查電腦為什麼變慢、網路為什麼不通，預設「只看不改」保護電腦安全 | 一般使用者、需要離線隱私的個人電腦 |
 | **智慧版（三層智慧派工引擎）** | 內建「總工頭自動帶小弟 ＋ 自動去重安全守門 ＋ 獨立審查官驗收」，複雜任務一次搞定 | 軟體工程師、研究人員、重度 AI 使用者 |
 | **工程圖版（專業圖面與結構解析）** | 針對專業工程圖面提供視覺與拓樸結構雙重檢查，幫工程師抓出連線與規格疏漏 | 硬體、電力、管線與室內設計等工程人員 |
+
+---
+
+## Status (RF-SMALL, measured 2026-12-11)
+- Purpose: public wiki pages
+- Writer: manual; Reader: public
+- Last real use: 2026-10-30 (last public page update)
+- Lifecycle: FROZEN (owner decision D7 in RF-SMALL PLAN); an internal working copy is newer
