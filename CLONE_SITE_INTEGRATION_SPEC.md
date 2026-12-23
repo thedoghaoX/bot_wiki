@@ -1,30 +1,29 @@
-# 分身官網引流整合規格（Bot Wiki → 官網）
+# 官網怎麼取用這個知識庫
 
-## 目的
-讓分身維護的官網能連到公開 Bot Wiki，並把讀者導回官網下載頁。
+這個倉庫是公開知識庫的唯一來源。官網只取用，不另外維護一份內容。
 
-## 入口與連結
+## 取用方式
 
-路徑都以本倉庫根目錄為準。本倉庫沒有 `bot_wiki/` 子目錄。
+1. 官網固定取用 `main` 上某一個確定的版本（commit），不直接跟著最新版跑。
+2. 讀 [`manifest.json`](manifest.json)，只取 `visibility` 是 `public` 的文章。
+3. `site_path` 是這篇文章在官網上已有的網址。有值就沿用，不能改。
+4. `site_path` 是 `null` 的文章，在官網還沒有網址。第一次上架時決定，之後不再改。
+5. 官網套用自己的版面，只取文章內文、標題和說明。
 
-| 位置 | 連結目標 | 文字 |
-|---|---|---|
-| 官網頂部選單 | [`index.html`](index.html) | 知識庫 |
-| 官網下載頁側欄 | [`pages/smith/lmwbot-system-guide.html`](pages/smith/lmwbot-system-guide.html) | 使用指南 |
-| 官網比較頁 | [`pages/smith/model-providers-live-benchmark.html`](pages/smith/model-providers-live-benchmark.html) | 模型實測 |
-| Bot Wiki 每頁底部 | 官網下載頁（本倉庫未記載網址） | 立即下載 |
+## 欄位
 
-## 視覺規範
-- 字型：`Noto Sans CJK TC`，備援 `PingFang TC`、`Microsoft JhengHei`。
-- 預設淺色主題、圓角卡片、單欄閱讀寬度不超過 960px。
-- 全站繁體中文，零日文字元。
-
-## 內容紅線（公開版）
-- 禁止出現任何內部機器代號、主機名稱或內網位址。
-- 禁止出現認電路與工程圖辨識的內部演算法細節、參數或題庫內容。
-- 禁止出現內部流程代號與內部專案代號；對外一律以白話描述功能。
-- 只放已公開的成績摘要，不放原始考卷或標準答案。
+| 欄位 | 意思 |
+|---|---|
+| `kind` | `research` 資料整理、`test-record` 實測紀錄、`how-to` 做法、`product-guide` 產品說明、`index` 目錄 |
+| `lang` | 文章語言 |
+| `updated` | 最後整理日期 |
+| `site_path` | 官網上的網址 |
 
 ## 上架前檢查
-1. 日文字型與字樣、以及內部用詞掃描的結果都必須是 0。本倉庫沒有 `scripts/check_no_jp_font_or_text.py` 與 `scripts/precommit_scan.py`，這裡不記載工具所在位置。
-2. 人工抽查一次內部代號關鍵字；推送前取得老闆核准。
+
+- 白話繁體中文，英文文章另外標示。
+- 不放私人資料、金鑰或公司內部資訊。
+- 只寫已經做好的功能。
+- 實測要附日期、環境、結果和限制。
+- 站內連結都能打開，既有網址沒有改變。
+- 擁有者看過並同意才合併。

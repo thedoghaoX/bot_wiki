@@ -1,4 +1,4 @@
-# Dual-Loop Reasoning: how we work with AI agents
+# Two loops: how we work with AI agents
 
 Most teams judge AI work by its latest result. At LMWBOT, we care more about what the work taught us. A result tells you where you stand today. Good reasoning tells you, and the next agent, what to do tomorrow.
 
