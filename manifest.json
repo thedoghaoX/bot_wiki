@@ -3,6 +3,26 @@
   "repository": "thedoghaoX/bot_wiki",
   "pages": [
     {
+      "id": "agentic-dual-loop-playbook",
+      "title": "AI 不鬼打牆工作手冊：做事與驗收分開的 6 個步驟",
+      "category": "工作流程",
+      "author": "smith",
+      "visibility": "public",
+      "canvas": "pages/smith/agentic_dual_loop_playbook.canvas.tsx",
+      "html": "pages/smith/agentic-dual-loop-playbook.html",
+      "data": []
+    },
+    {
+      "id": "lmwbot-system-guide",
+      "title": "LMWBOT 系統白話指南：一般版、智慧版與工程圖版怎麼選",
+      "category": "使用指南",
+      "author": "smith",
+      "visibility": "public",
+      "canvas": "pages/smith/lmwbot_system_guide.canvas.tsx",
+      "html": "pages/smith/lmwbot-system-guide.html",
+      "data": []
+    },
+    {
       "id": "model-providers-live-benchmark",
       "title": "五大 AI 模型陣營 CLI 實機評測與 6 大職位黃金組合指南",
       "category": "模型評測",
